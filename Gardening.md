@@ -13,6 +13,6 @@
 ![image](https://github.com/grammarly740-lang/aashaa/blob/77489ca838aaf0fa26bd76ae0813e16ae22d2362/Home-Garden-ideas-01-jpg.webp)
 
 <div align="left">
-<a href="https://https://www.youtube.com/watch?v=UAX61MAPRZI">
+<a href="https://www.youtube.com/watch?v=UAX61MAPRZI">
 <img src="http://img.youtube.com/vi/UAX61MAPRZI/0.jpg"dty;e="width:100%;">
 </a>
