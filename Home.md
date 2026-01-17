@@ -1,3 +1,6 @@
+**Table of Contents**
+1. [intro](welcome-to-the-aashaa-wiki)
+
 # Welcome to the aashaa wiki!
 ## Welcome to the aashaa wiki!
 ### **Welcome to the aashaa wiki!**
