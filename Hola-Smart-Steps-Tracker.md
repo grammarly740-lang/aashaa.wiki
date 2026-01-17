@@ -1,4 +1,10 @@
-# Vita Core Smart Steps Tracker
+
+
+
+
+
+
+# Hola Smart Steps Tracker
 
     -Step up your day towards healthy habit
 
@@ -19,3 +25,6 @@ Our step tracker is designed to gently bring walking back into your daily routin
 Because every step you take truly counts.
 
 To learn more about our device [click here](https://www.pinterest.com/pin/498421883783927153/)
+## How It Works
+A smartwatch works by using built-in motion sensors like an accelerometer and gyroscope to detect your movements. These sensors count steps by tracking arm motion patterns. The watch processes this data in real time, displays your activity, and syncs it with an app to show progress, trends, and rewards—helping you stay aware and motivated throughout the day.
+
