@@ -1,5 +1,5 @@
 **Table of Contents**
-1. [intro](welcome-to-the-aashaa-wiki)
+1. [intro](#welcome-to-the-aashaa-wiki)
 
 # Welcome to the aashaa wiki!
 ## Welcome to the aashaa wiki!
@@ -15,6 +15,7 @@
 | Hi | How | are | u |
 | Hi | How | are | u |
 
+[pinterest](https://www.pinterest.com/pin/4609645394055431680/)
 
 #### [Hi click here](https://www.fita.in/)
 
